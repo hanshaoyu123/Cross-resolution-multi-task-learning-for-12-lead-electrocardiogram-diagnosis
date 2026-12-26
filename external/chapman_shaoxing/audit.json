@@ -1,0 +1,58 @@
+{
+  "dataset_dir": "D:\\Cross-Resolution Multi-Task Deep Learning for 12-Lead\\Chapman-Shaoxing Dataset",
+  "n_records": 45152,
+  "n_unique_records": 45152,
+  "n_missing_dx": 0,
+  "n_missing_age": 2,
+  "n_missing_sex": 0,
+  "header_signatures": {
+    "n_sig=12,fs=500,formats=16+24": 45152
+  },
+  "n_structural_errors": 0,
+  "structural_errors": [],
+  "mapped_class_counts": {
+    "MI": 123,
+    "STTC": 10358,
+    "CD": 3185,
+    "HYP": 769
+  },
+  "norm_proxy_count": 6970,
+  "any_mapped_abnormality_count": 12811,
+  "n_unique_snomed_codes_observed": 94,
+  "n_nonempty_combinations": 4631,
+  "mapping_definition": {
+    "NORM_proxy": "No mapped MI/STTC/CD/HYP abnormality and SNOMED 426783006 (sinus rhythm) is present.",
+    "MI": [
+      "164865005"
+    ],
+    "STTC": [
+      "111975006",
+      "164930006",
+      "164931005",
+      "164934002",
+      "428750005",
+      "429622005",
+      "59931005"
+    ],
+    "CD": [
+      "164909002",
+      "164947007",
+      "195042002",
+      "195060002",
+      "233917008",
+      "270492004",
+      "27885002",
+      "28189009",
+      "54016002",
+      "59118001",
+      "698252002",
+      "74390002"
+    ],
+    "HYP": [
+      "164873001",
+      "446358003",
+      "89792004"
+    ]
+  },
+  "important_note": "The local archive contains 45152 records, whereas the supplied 2022 Scientific Data article describes 25770 SPH records. The local WFDB files are treated as the authoritative external dataset in this project."
+}

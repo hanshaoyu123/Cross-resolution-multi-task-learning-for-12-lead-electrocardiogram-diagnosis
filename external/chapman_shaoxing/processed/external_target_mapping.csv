@@ -1,0 +1,39 @@
+snomed_code,condition_name,ptbxl_superclass
+164865005,myocardial infarction,MI
+57054005,acute myocardial infarction,MI
+54329005,anterior myocardial infarction,MI
+428750005,nonspecific ST-T abnormality,STTC
+55930002,ST changes,STTC
+429622005,ST depression,STTC
+164930006,ST interval abnormal,STTC
+164931005,ST elevation,STTC
+164934002,T-wave abnormal,STTC
+59931005,T-wave inversion,STTC
+111975006,prolonged QT interval,STTC
+164937009,abnormal U wave,STTC
+270492004,first-degree AV block,CD
+195042002,second-degree AV block,CD
+54016002,Mobitz type I AV block,CD
+28189009,Mobitz type II AV block,CD
+27885002,complete AV block,CD
+233917008,AV block,CD
+698252002,nonspecific intraventricular conduction disturbance,CD
+164909002,left bundle branch block,CD
+733534002,complete left bundle branch block,CD
+251120003,incomplete left bundle branch block,CD
+59118001,right bundle branch block,CD
+713427006,complete right bundle branch block,CD
+713426002,incomplete right bundle branch block,CD
+6374002,bundle branch block,CD
+445118002,left anterior fascicular block,CD
+445211001,left posterior fascicular block,CD
+164947007,prolonged PR interval,CD
+74390002,Wolff-Parkinson-White pattern,CD
+195060002,ventricular pre-excitation,CD
+164873001,left ventricular hypertrophy,HYP
+55827005,left ventricular high voltage,HYP
+89792004,right ventricular hypertrophy,HYP
+446358003,right atrial hypertrophy,HYP
+446813000,left atrial hypertrophy,HYP
+67741000119109,left atrial enlargement,HYP
+67751000119106,right atrial high voltage,HYP

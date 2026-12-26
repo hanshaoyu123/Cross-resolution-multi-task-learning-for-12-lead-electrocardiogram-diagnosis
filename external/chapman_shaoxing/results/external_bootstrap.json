@@ -1,0 +1,90 @@
+[
+  {
+    "model": "M4",
+    "seed": 42,
+    "scope": "all_5class",
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "macro_auroc": [
+      0.9040055334577564,
+      0.9134683630476083
+    ],
+    "macro_auprc": [
+      0.6787213281547775,
+      0.6996410930193206
+    ],
+    "macro_f1": [
+      0.5802764219800198,
+      0.5879677621064597
+    ],
+    "brier": [
+      0.1314689740538597,
+      0.1350001573562622
+    ]
+  },
+  {
+    "model": "M4",
+    "seed": 42,
+    "scope": "pathology_4class",
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "macro_auroc": [
+      0.8951838834879923,
+      0.9064232069638951
+    ],
+    "macro_auprc": [
+      0.6409292796090447,
+      0.6665121213732835
+    ],
+    "macro_f1": [
+      0.5485704877420121,
+      0.5565058751396957
+    ],
+    "brier": [
+      0.13090836256742477,
+      0.13454300947487355
+    ]
+  },
+  {
+    "model": "M6",
+    "seed": 42,
+    "scope": "all_5class",
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "macro_auroc": [
+      0.8982866965660323,
+      0.907665756716839
+    ],
+    "macro_auprc": [
+      0.6660218370910999,
+      0.685299178198175
+    ],
+    "macro_f1": [
+      0.5787806409536668,
+      0.5862023452143266
+    ],
+    "brier": [
+      0.13811694644391537,
+      0.14162635430693626
+    ]
+  },
+  {
+    "model": "M6",
+    "seed": 42,
+    "scope": "pathology_4class",
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "macro_auroc": [
+      0.8892126502725224,
+      0.9005064864667981
+    ],
+    "macro_auprc": [
+      0.630489970695018,
+      0.6529678059976859
+    ],
+    "macro_f1": [
+      0.5456408149493831,
+      0.5532473007024333
+    ],
+    "brier": [
+      0.1400956090539694,
+      0.14388660080730914
+    ]
+  }
+]

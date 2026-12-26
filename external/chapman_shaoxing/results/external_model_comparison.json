@@ -1,0 +1,46 @@
+[
+  {
+    "scope": "all_5class",
+    "n_records": 24796,
+    "m4_macro_auroc": 0.9061226501315675,
+    "m6_macro_auroc": 0.9017482805021336,
+    "difference_m4_minus_m6": 0.0043743696294338275,
+    "ci_low": 0.003185865369107821,
+    "ci_high": 0.00545030969832099,
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "bootstrap_samples": 2000
+  },
+  {
+    "scope": "pathology_4class",
+    "n_records": 24796,
+    "m4_macro_auroc": 0.8979612250795022,
+    "m6_macro_auroc": 0.8941523281080761,
+    "difference_m4_minus_m6": 0.0038088969714260568,
+    "ci_low": 0.002484406011266066,
+    "ci_high": 0.005074411652203661,
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "bootstrap_samples": 2000
+  },
+  {
+    "scope": "strict_mappable_5class",
+    "n_records": 13576,
+    "m4_macro_auroc": 0.917266184108778,
+    "m6_macro_auroc": 0.9167189773772357,
+    "difference_m4_minus_m6": 0.0005472067315422935,
+    "ci_low": -0.0012910977168577365,
+    "ci_high": 0.0023365415066036025,
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "bootstrap_samples": 2000
+  },
+  {
+    "scope": "strict_mappable_pathology_4class",
+    "n_records": 13576,
+    "m4_macro_auroc": 0.9128033986706138,
+    "m6_macro_auroc": 0.9130523064076496,
+    "difference_m4_minus_m6": -0.00024890773703578617,
+    "ci_low": -0.0024087164957651203,
+    "ci_high": 0.0020155134312524994,
+    "method": "record-level bootstrap; patient IDs unavailable",
+    "bootstrap_samples": 2000
+  }
+]

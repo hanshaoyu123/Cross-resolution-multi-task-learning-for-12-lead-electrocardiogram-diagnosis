@@ -1,0 +1,52 @@
+{
+  "macro_auroc": 0.9079132674981547,
+  "macro_auprc": 0.6799948905847861,
+  "macro_f1": 0.5903572067600251,
+  "micro_f1": 0.6772465553295711,
+  "hamming_loss": 0.1817551217938377,
+  "brier": 0.1427520513534546,
+  "ece": 0.11394822690542772,
+  "thresholds": [
+    0.8500000238418579,
+    0.4099999964237213,
+    0.4399999976158142,
+    0.5099999904632568,
+    0.5299999713897705
+  ],
+  "per_class_auroc": [
+    0.9425824173756171,
+    0.9334097047204459,
+    0.8932990844845932,
+    0.8997107186944665,
+    0.8705644122156513
+  ],
+  "per_class_auprc": [
+    0.8384156539509274,
+    0.17233024984720965,
+    0.9127402943571419,
+    0.7720244376653679,
+    0.7044638171032838
+  ],
+  "per_class_f1": [
+    0.7518829981718465,
+    0.058088788562829195,
+    0.8124925497675527,
+    0.6666069990154837,
+    0.6627146982824137
+  ],
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "split_file": "D:\\Cross-Resolution Multi-Task Deep Learning for 12-Lead\\external\\chapman_shaoxing\\processed\\splits\\test.csv",
+  "checkpoint": "D:\\Cross-Resolution Multi-Task Deep Learning for 12-Lead\\runs\\formal\\main_m6_crmt_seed2027\\best.pt",
+  "corruption": {
+    "type": "none"
+  },
+  "calibration": {
+    "applied": false
+  }
+}

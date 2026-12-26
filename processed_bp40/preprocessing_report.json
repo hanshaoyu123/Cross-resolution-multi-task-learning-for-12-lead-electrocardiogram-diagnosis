@@ -1,0 +1,31 @@
+{
+  "filter": "4th-order Butterworth SOS, 0.5-40 Hz, zero-phase sosfiltfilt",
+  "n_records": 21799,
+  "n_training_records": 17084,
+  "sampling_rates": [
+    100,
+    500
+  ],
+  "arrays": {
+    "100": {
+      "path": "D:\\Cross-Resolution Multi-Task Deep Learning for 12-Lead\\processed_bp40\\signals_100hz_mV.npy",
+      "shape": [
+        21799,
+        1000,
+        12
+      ],
+      "dtype": "float32"
+    },
+    "500": {
+      "path": "D:\\Cross-Resolution Multi-Task Deep Learning for 12-Lead\\processed_bp40\\signals_500hz_mV.npy",
+      "shape": [
+        21799,
+        5000,
+        12
+      ],
+      "dtype": "float32"
+    }
+  },
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0"
+}
