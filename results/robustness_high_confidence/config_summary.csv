@@ -1,0 +1,2 @@
+config,macro_auroc_mean,macro_auroc_std,macro_auroc_count,macro_auprc_mean,macro_auprc_std,macro_auprc_count,macro_f1_mean,macro_f1_std,macro_f1_count,micro_f1_mean,micro_f1_std,micro_f1_count,brier_mean,brier_std,brier_count,ece_mean,ece_std,ece_count
+main_m4_500_multitask,0.9323498447274833,0.0007489888138331833,5,0.8198227307577024,0.0006904218451979294,5,0.748355434799357,0.0033568737501032493,5,0.7933022187033857,0.0016406091031211118,5,0.08688781410455704,0.0010399253399763742,5,0.05891237212699361,0.00225443923166564,5

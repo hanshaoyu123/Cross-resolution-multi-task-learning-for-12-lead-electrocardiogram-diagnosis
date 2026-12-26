@@ -1,0 +1,70 @@
+{
+  "method": "Patient-clustered bootstrap of five-seed average macro AUROC; the same patient resample is used across seeds and models.",
+  "results": [
+    {
+      "comparison": "M6_vs_M4",
+      "reference": "M6",
+      "comparator": "M4",
+      "reference_macro_auroc": 0.9230514869968353,
+      "comparator_macro_auroc": 0.9254669547954819,
+      "mean_difference": -0.0024154677986466533,
+      "ci_low": -0.0040281984306643455,
+      "ci_high": -0.0008014174083882939,
+      "p_two_sided": 0.0029985007496251873,
+      "bootstrap_samples": 2000,
+      "seeds": 5
+    },
+    {
+      "comparison": "M6_vs_M5",
+      "reference": "M6",
+      "comparator": "M5",
+      "reference_macro_auroc": 0.9230514869968353,
+      "comparator_macro_auroc": 0.9219256187739846,
+      "mean_difference": 0.0011258682228506567,
+      "ci_low": -0.00038705794389846113,
+      "ci_high": 0.002644023581305817,
+      "p_two_sided": 0.16391804097951024,
+      "bootstrap_samples": 2000,
+      "seeds": 5
+    },
+    {
+      "comparison": "M4_vs_M2",
+      "reference": "M4",
+      "comparator": "M2",
+      "reference_macro_auroc": 0.9254669547954819,
+      "comparator_macro_auroc": 0.922475995659975,
+      "mean_difference": 0.0029909591355069542,
+      "ci_low": 0.0015991076224842055,
+      "ci_high": 0.004421440260878785,
+      "p_two_sided": 0.0009995002498750624,
+      "bootstrap_samples": 2000,
+      "seeds": 5
+    },
+    {
+      "comparison": "M3_vs_M1",
+      "reference": "M3",
+      "comparator": "M1",
+      "reference_macro_auroc": 0.9220838484421823,
+      "comparator_macro_auroc": 0.9218922819903378,
+      "mean_difference": 0.00019156645184448262,
+      "ci_low": -0.0010808095829886789,
+      "ci_high": 0.0014330696672591892,
+      "p_two_sided": 0.7906046976511744,
+      "bootstrap_samples": 2000,
+      "seeds": 5
+    },
+    {
+      "comparison": "M4_vs_M3",
+      "reference": "M4",
+      "comparator": "M3",
+      "reference_macro_auroc": 0.9254669547954819,
+      "comparator_macro_auroc": 0.9220838484421823,
+      "mean_difference": 0.0033831063532996364,
+      "ci_low": 0.0016664267737777488,
+      "ci_high": 0.005143203283285075,
+      "p_two_sided": 0.0009995002498750624,
+      "bootstrap_samples": 2000,
+      "seeds": 5
+    }
+  ]
+}

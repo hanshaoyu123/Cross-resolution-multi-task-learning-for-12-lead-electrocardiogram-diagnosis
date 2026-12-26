@@ -1,0 +1,5 @@
+evaluation,n_seeds,macro_auroc_mean,macro_auroc_std,macro_auprc_mean,macro_f1_mean,note
+official_fold10,5,0.925466954795482,0.0016830292527833,0.8220698548494578,0.7433609717268155,Primary patient-isolated test set
+temporal_patient_anchored,5,0.942901655163946,0.0012130143194053,0.8665507199937534,0.7771496559530793,Patient first-date temporal holdout
+high_confidence_labels,5,0.9323498447274832,0.0007489888138331,0.8198227307577024,0.748355434799357,Different label cohort; not directly comparable
+ten_fold_cv,10,0.9384467120152884,0.006892522684751211,0.8447534503259183,0.7636939717633782,"Ten patient-disjoint official folds, seed 42"

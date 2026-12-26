@@ -1,0 +1,10 @@
+{
+  "M4": {
+    "explained_variance_pca50": 0.9892635941505432,
+    "silhouette_single_label": 0.14295481145381927
+  },
+  "M6": {
+    "explained_variance_pca50": 0.9933931231498718,
+    "silhouette_single_label": 0.13763538002967834
+  }
+}
