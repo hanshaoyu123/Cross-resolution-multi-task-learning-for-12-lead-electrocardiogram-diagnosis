@@ -1,0 +1,9 @@
+_base_: main_m6_crmt.yaml
+run_name: aux_no_rhythm
+tasks:
+  use_subclass: true
+  use_rhythm: false
+task_weights:
+  rhythm: 0.0
+  alignment: 0.05
+

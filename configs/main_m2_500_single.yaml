@@ -1,0 +1,16 @@
+_base_: base.yaml
+run_name: main_m2_500hz_single
+model:
+  resolution: "500"
+  fusion: mean
+tasks:
+  use_subclass: false
+  use_rhythm: false
+  use_form: false
+task_weights:
+  sub: 0.0
+  rhythm: 0.0
+  form: 0.0
+  hierarchy: 0.0
+  alignment: 0.0
+

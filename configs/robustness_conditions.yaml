@@ -1,0 +1,60 @@
+conditions:
+  - name: clean
+    type: none
+  - name: gaussian_20db
+    type: gaussian
+    snr_db: 20
+  - name: gaussian_10db
+    type: gaussian
+    snr_db: 10
+  - name: gaussian_5db
+    type: gaussian
+    snr_db: 5
+  - name: gaussian_0db
+    type: gaussian
+    snr_db: 0
+  - name: baseline_wander
+    type: baseline_wander
+    amplitude_mv: 0.2
+    low_hz: 0.05
+    high_hz: 0.5
+  - name: muscle_noise_10db
+    type: muscle_noise
+    snr_db: 10
+    low_hz: 20
+    high_hz: 45
+  - name: burst_noise_10db
+    type: burst_noise
+    snr_db: 10
+    duration_seconds: 0.5
+  - name: lowpass_40hz
+    type: lowpass
+    high_hz: 40
+  - name: lowpass_20hz
+    type: lowpass
+    high_hz: 20
+  - name: resample_250hz
+    type: resample
+    target_hz: 250
+  - name: resample_100hz
+    type: resample
+    target_hz: 100
+  - name: resample_50hz
+    type: resample
+    target_hz: 50
+  - name: drop_1_lead
+    type: lead_dropout
+    n_leads: 1
+  - name: drop_2_leads
+    type: lead_dropout
+    n_leads: 2
+  - name: drop_3_leads
+    type: lead_dropout
+    n_leads: 3
+  - name: amplitude_1_2x
+    type: amplitude_scale
+    scale: 1.2
+  - name: amplitude_0_8x
+    type: amplitude_scale
+    scale: 0.8
+

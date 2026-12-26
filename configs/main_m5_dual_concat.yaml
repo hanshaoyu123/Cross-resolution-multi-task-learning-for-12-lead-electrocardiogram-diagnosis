@@ -1,0 +1,8 @@
+_base_: base.yaml
+run_name: main_m5_dual_concat
+model:
+  resolution: dual
+  fusion: concat
+task_weights:
+  alignment: 0.0
+

@@ -1,0 +1,72 @@
+seed: 42
+output_dir: runs
+run_name: crmt_dual_multitask
+
+data:
+  processed_dir: processed
+  split_dir: processed/splits
+  label_set: official
+  sampler: shuffle
+  sampler_cap: 10.0
+  bandpass:
+    low_hz: null
+    high_hz: null
+
+model:
+  resolution: dual
+  fusion: gated
+  n_leads: 12
+  d_model: 128
+  hidden_channels: 64
+  dropout: 0.2
+
+tasks:
+  use_subclass: true
+  use_rhythm: true
+  use_form: false
+
+task_weights:
+  dx: 1.0
+  sub: 0.20
+  rhythm: 0.10
+  form: 0.0
+  hierarchy: 0.10
+  alignment: 0.05
+
+training:
+  device: auto
+  deterministic: true
+  epochs: 80
+  batch_size: 64
+  num_workers: 0
+  pin_memory: true
+  learning_rate: 0.0001
+  min_learning_rate: 0.000001
+  weight_decay: 0.0001
+  gradient_clip_norm: 1.0
+  early_stopping_patience: 15
+  early_stopping_min_delta: 0.0001
+  pos_weight_cap: 10.0
+  amp: true
+  focal_gamma: 0.0
+  augmentation:
+    enabled: true
+    amplitude_scale: [0.9, 1.1]
+    time_shift_seconds: 0.1
+    baseline_probability: 0.25
+    baseline_amplitude_mv: [0.01, 0.08]
+    baseline_low_hz: 0.05
+    baseline_high_hz: 0.5
+    noise_probability: 0.5
+    noise_std_mv: [0.005, 0.02]
+    time_mask_probability: 0.2
+    time_mask_fraction: 0.08
+
+evaluation:
+  batch_size: 128
+  branch: null
+  threshold_low: 0.05
+  threshold_high: 0.95
+  threshold_steps: 91
+  bootstrap_samples: 500
+  temperature_scaling: false

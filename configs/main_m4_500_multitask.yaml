@@ -1,0 +1,8 @@
+_base_: base.yaml
+run_name: main_m4_500hz_multitask
+model:
+  resolution: "500"
+  fusion: mean
+task_weights:
+  alignment: 0.0
+

@@ -1,0 +1,7 @@
+_base_: main_m6_crmt.yaml
+run_name: aux_common_bandwidth_40hz
+data:
+  signal_dir: processed_bp40
+  bandpass:
+    low_hz: null
+    high_hz: null

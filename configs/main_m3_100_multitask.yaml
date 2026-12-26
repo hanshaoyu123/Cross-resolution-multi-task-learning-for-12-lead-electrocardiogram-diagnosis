@@ -1,0 +1,8 @@
+_base_: base.yaml
+run_name: main_m3_100hz_multitask
+model:
+  resolution: "100"
+  fusion: mean
+task_weights:
+  alignment: 0.0
+

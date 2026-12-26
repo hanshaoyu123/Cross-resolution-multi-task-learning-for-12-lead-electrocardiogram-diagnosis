@@ -1,0 +1,5 @@
+_base_: main_m6_crmt.yaml
+run_name: aux_no_hierarchy
+task_weights:
+  hierarchy: 0.0
+

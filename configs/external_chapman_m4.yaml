@@ -1,0 +1,19 @@
+_base_: main_m4_500_multitask.yaml
+run_name: external_chapman_m4
+data:
+  processed_dir: external/chapman_shaoxing/processed
+  signal_dir: external/chapman_shaoxing/processed
+  split_dir: external/chapman_shaoxing/processed/splits
+  label_set: official
+  bandpass:
+    low_hz: null
+    high_hz: null
+training:
+  device: cpu
+  batch_size: 64
+  num_workers: 0
+evaluation:
+  batch_size: 64
+  bootstrap_samples: 0
+  temperature_scaling: false
+

@@ -1,0 +1,8 @@
+_base_: base.yaml
+run_name: main_m6_crmt
+model:
+  resolution: dual
+  fusion: gated
+task_weights:
+  alignment: 0.05
+
