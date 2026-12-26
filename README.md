@@ -1,1 +1,0 @@
-# Cross-resolution-multi-task-learning-for-12-lead-electrocardiogram-diagnosis
